@@ -1,0 +1,4 @@
+#!/bin/sh
+# Opens the "How CPUs Work" side trip from this folder.
+# The study page itself lives in ~/learning; this only starts it.
+exec "$HOME/learning/study" cpu "$@"

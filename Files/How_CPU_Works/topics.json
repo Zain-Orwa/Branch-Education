@@ -1,0 +1,214 @@
+{
+  "video": "How CPUs Work",
+  "channel": "Branch Education",
+  "source": "Videos/How_CPU_Works.mp4",
+  "topics": [
+    {
+      "index": 1,
+      "title": "The CPU Inside Your Computer",
+      "start": "00:00",
+      "start_s": 0,
+      "end_s": 105,
+      "duration_s": 105,
+      "clip": "Videos/How_CPU_Works_topics/01-The-CPU-Inside-Your-Computer.mp4"
+    },
+    {
+      "index": 2,
+      "title": "The Technological DNA of CPUs",
+      "start": "01:45",
+      "start_s": 105,
+      "end_s": 208,
+      "duration_s": 103,
+      "clip": "Videos/How_CPU_Works_topics/02-The-Technological-DNA-of-CPUs.mp4"
+    },
+    {
+      "index": 3,
+      "title": "Teardown of a Laptop",
+      "start": "03:28",
+      "start_s": 208,
+      "end_s": 279,
+      "duration_s": 71,
+      "clip": "Videos/How_CPU_Works_topics/03-Teardown-of-a-Laptop.mp4"
+    },
+    {
+      "index": 4,
+      "title": "A CPU Die",
+      "start": "04:39",
+      "start_s": 279,
+      "end_s": 359,
+      "duration_s": 80,
+      "clip": "Videos/How_CPU_Works_topics/04-A-CPU-Die.mp4"
+    },
+    {
+      "index": 5,
+      "title": "Analogy of a CPU",
+      "start": "05:59",
+      "start_s": 359,
+      "end_s": 430,
+      "duration_s": 71,
+      "clip": "Videos/How_CPU_Works_topics/05-Analogy-of-a-CPU.mp4"
+    },
+    {
+      "index": 6,
+      "title": "Explaining the CPU Analogy",
+      "start": "07:10",
+      "start_s": 430,
+      "end_s": 587,
+      "duration_s": 157,
+      "clip": "Videos/How_CPU_Works_topics/06-Explaining-the-CPU-Analogy.mp4"
+    },
+    {
+      "index": 7,
+      "title": "How do CPUs Complete Instructions?",
+      "start": "09:47",
+      "start_s": 587,
+      "end_s": 754,
+      "duration_s": 167,
+      "clip": "Videos/How_CPU_Works_topics/07-How-do-CPUs-Complete-Instructions.mp4"
+    },
+    {
+      "index": 8,
+      "title": "The Program Counter",
+      "start": "12:34",
+      "start_s": 754,
+      "end_s": 813,
+      "duration_s": 59,
+      "clip": "Videos/How_CPU_Works_topics/08-The-Program-Counter.mp4"
+    },
+    {
+      "index": 9,
+      "title": "Loops and Branches",
+      "start": "13:33",
+      "start_s": 813,
+      "end_s": 961,
+      "duration_s": 148,
+      "clip": "Videos/How_CPU_Works_topics/09-Loops-and-Branches.mp4"
+    },
+    {
+      "index": 10,
+      "title": "All Possible Instructions",
+      "start": "16:01",
+      "start_s": 961,
+      "end_s": 1027,
+      "duration_s": 66,
+      "clip": "Videos/How_CPU_Works_topics/10-All-Possible-Instructions.mp4"
+    },
+    {
+      "index": 11,
+      "title": "Fetch Decode Execute",
+      "start": "17:07",
+      "start_s": 1027,
+      "end_s": 1274,
+      "duration_s": 247,
+      "clip": "Videos/How_CPU_Works_topics/11-Fetch-Decode-Execute.mp4"
+    },
+    {
+      "index": 12,
+      "title": "CPU Clock and Fetch Decode Execute",
+      "start": "21:14",
+      "start_s": 1274,
+      "end_s": 1373,
+      "duration_s": 99,
+      "clip": "Videos/How_CPU_Works_topics/12-CPU-Clock-and-Fetch-Decode-Execute.mp4"
+    },
+    {
+      "index": 13,
+      "title": "Uncovering the Technological DNA: Fetch Decode Execute",
+      "start": "22:53",
+      "start_s": 1373,
+      "end_s": 1427,
+      "duration_s": 54,
+      "clip": "Videos/How_CPU_Works_topics/13-Uncovering-the-Technological-DNA-Fetch-Decode-Execute.mp4"
+    },
+    {
+      "index": 14,
+      "title": "ASICs and FPGAs",
+      "start": "23:47",
+      "start_s": 1427,
+      "end_s": 1475,
+      "duration_s": 48,
+      "clip": "Videos/How_CPU_Works_topics/14-ASICs-and-FPGAs.mp4"
+    },
+    {
+      "index": 15,
+      "title": "Memory and Writeback",
+      "start": "24:35",
+      "start_s": 1475,
+      "end_s": 1536,
+      "duration_s": 61,
+      "clip": "Videos/How_CPU_Works_topics/15-Memory-and-Writeback.mp4"
+    },
+    {
+      "index": 16,
+      "title": "Sponsored Section",
+      "start": "25:36",
+      "start_s": 1536,
+      "end_s": 1682,
+      "duration_s": 146,
+      "clip": "Videos/How_CPU_Works_topics/16-Sponsored-Section.mp4"
+    },
+    {
+      "index": 17,
+      "title": "RISC vs CISC",
+      "start": "28:02",
+      "start_s": 1682,
+      "end_s": 1809,
+      "duration_s": 127,
+      "clip": "Videos/How_CPU_Works_topics/17-RISC-vs-CISC.mp4"
+    },
+    {
+      "index": 18,
+      "title": "About Branch Education",
+      "start": "30:09",
+      "start_s": 1809,
+      "end_s": 1869,
+      "duration_s": 60,
+      "clip": "Videos/How_CPU_Works_topics/18-About-Branch-Education.mp4"
+    },
+    {
+      "index": 19,
+      "title": "Extrapolating to the M1",
+      "start": "31:09",
+      "start_s": 1869,
+      "end_s": 2016,
+      "duration_s": 147,
+      "clip": "Videos/How_CPU_Works_topics/19-Extrapolating-to-the-M1.mp4"
+    },
+    {
+      "index": 20,
+      "title": "The Diagram of a Performance Core",
+      "start": "33:36",
+      "start_s": 2016,
+      "end_s": 2049,
+      "duration_s": 33,
+      "clip": "Videos/How_CPU_Works_topics/20-The-Diagram-of-a-Performance-Core.mp4"
+    },
+    {
+      "index": 21,
+      "title": "CPU vs SoC",
+      "start": "34:09",
+      "start_s": 2049,
+      "end_s": 2098,
+      "duration_s": 49,
+      "clip": "Videos/How_CPU_Works_topics/21-CPU-vs-SoC.mp4"
+    },
+    {
+      "index": 22,
+      "title": "GPU Architecture",
+      "start": "34:58",
+      "start_s": 2098,
+      "end_s": 2155,
+      "duration_s": 57,
+      "clip": "Videos/How_CPU_Works_topics/22-GPU-Architecture.mp4"
+    },
+    {
+      "index": 23,
+      "title": "Thank You to Our Supporters",
+      "start": "35:55",
+      "start_s": 2155,
+      "end_s": 2182.86,
+      "duration_s": 27.86,
+      "clip": "Videos/How_CPU_Works_topics/23-Thank-You-to-Our-Supporters.mp4"
+    }
+  ]
+}

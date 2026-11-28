@@ -1,0 +1,10 @@
+# Videos stay on this Mac (too big for GitHub)
+*.mp4
+*.mkv
+*.mov
+
+# macOS
+.DS_Store
+
+# Claude Code local-only settings
+.claude/settings.local.json
