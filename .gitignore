@@ -8,3 +8,6 @@
 
 # Claude Code local-only settings
 .claude/settings.local.json
+
+# Generated figure pages, copied textures, and screenshot captures
+/figures/how-cpus-work/out/
